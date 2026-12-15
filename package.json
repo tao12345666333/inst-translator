@@ -5,7 +5,7 @@
   "type": "module",
   "packageManager": "pnpm@10.33.2",
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.19.0"
   },
   "scripts": {
     "dev": "vite build --watch",
@@ -15,13 +15,13 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
     "@types/chrome": "^0.3.6",
+    "@types/node": "^26.6.5",
     "rimraf": "^6.0.1",
-    "typescript": "^5.5.4",
-    "vite": "^5.4.0",
-    "vitest": "^2.1.8",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3",
+    "vite-plugin-static-copy": "^4.1.1",
     "vite-plugin-web-extension": "^4.3.0",
-    "vite-plugin-static-copy": "^0.17.1"
+    "vitest": "^5.1.2"
   }
 }

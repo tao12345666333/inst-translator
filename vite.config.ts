@@ -14,15 +14,14 @@ export default defineConfig({
     }),
     viteStaticCopy({
       targets: [
-        { src: 'icons/*', dest: 'icons' },
-        { src: 'src/frame.html', dest: 'src' },
-        { src: 'src/popup.html', dest: 'src' }
+        { src: 'icons/*', dest: '.' },
+        { src: 'src/frame.html', dest: '.' },
+        { src: 'src/popup.html', dest: '.' }
       ]
     })
   ],
   build: {
     sourcemap: false,
-    minify: 'esbuild',
     outDir: 'dist',
     emptyOutDir: true
   }
